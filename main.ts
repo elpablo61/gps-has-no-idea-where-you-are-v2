@@ -2,8 +2,9 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const line =
-  "You have arrived. Your destination is this field. It has always been this field.";
+  "You have arrived. Your destination is this wheat field. It has always been this wheat field.";
 
+// GPS voice: calm, certain, and completely unbothered that you are lost.
 // Keep the entry exactly one line: collapse any stray whitespace.
 const singleLine = line.replace(/\s+/g, " ").trim();
 if (singleLine.length < 1 || singleLine.length > 200) {
